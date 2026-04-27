@@ -2,6 +2,8 @@
 
 Python implementation of the Jiles-Atherton model of magnetic hysteresis, ported from the original Octave/MATLAB repository by Roman Szewczyk.
 
+Converted automaticaly from the repo: github.com/romanszewczyk
+
 ## Features
 
 - **Isotropic model** — Langevin anhysteretic magnetization
